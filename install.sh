@@ -22,9 +22,6 @@ sudo -v
 # snapper
 ./install_snapper.sh
 
-# limine
-./install_limine.sh
-
 # ghostty
 ./install_ghostty.sh
 

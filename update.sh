@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 
 # update font
-omarchy font set "Maple Mono NF CN" >/dev/null
-occ update font
+./install_fonts.sh
 
 # hypr
 ./install_hypr.sh
