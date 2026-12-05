@@ -67,13 +67,13 @@ o.bind("SUPER + O", "Toggle floating", hl.dsp.window.float({ action = "toggle" }
 o.bind("SUPER + V", "Toggle split", hl.dsp.layout("togglesplit"))
 o.bind("SUPER + D", "Launch apps", "omarchy-menu toggle apps")
 o.bind("SUPER + M", "Show key bindings", "omarchy-menu-keybindings")
-o.bind("SUPER + E", "File manager", { omarchy = "nautilus" })
+o.bind("SUPER + E", "File manager", "omarchy-launch-files")
 o.bind("SUPER + Y", "YouTube", { webapp = "https://youtube.com/" })
 o.bind("SUPER + A", "ChatGPT", { webapp = "https://chatgpt.com/" })
 o.bind("SUPER + SHIFT + A", "ChatGPT Temporary", { webapp = "https://chatgpt.com/?temporary-chat=true" })
 o.bind("SUPER + SHIFT + B", "Browser (private)", { omarchy = "browser --private" })
 o.bind("SUPER + SHIFT + Y", "YouTube Music", { webapp = "https://music.youtube.com/" })
-o.bind("SUPER + SHIFT + E", "File manager (cwd)", { omarchy = "nautilus-cwd" })
+o.bind("SUPER + SHIFT + E", "File manager (cwd)", "omarchy-launch-files-cwd")
 o.bind("SUPER + SHIFT + RETURN", "Floating terminal", "omarchy launch floating terminal with presentation bash")
 
 -- Move focus with SUPER + vi mode keys
