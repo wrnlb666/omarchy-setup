@@ -9,5 +9,8 @@ for path in hypr/*; do
         cp \
             "${HOME}/.config/hypr/${conf}" \
             "${HOME}/.config/hypr/${conf}.bak"
+    if [[ "$conf" == "devicefix.lua" ]]; then
+        continue
+    fi
     ln -sf "$(pwd)/hypr/${conf}" ~/.config/hypr/
 done
