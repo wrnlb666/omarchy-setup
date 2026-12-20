@@ -101,8 +101,8 @@ o.bind("ALT + L", "Next window in group", hl.dsp.group.next())
 o.bind("ALT + H", "Previous window in group", hl.dsp.group.prev())
 
 -- Navigate a single set of grouped windows with scroll
-o.bind("ALT + mouse_up", "Previous window in group", hl.dsp.group.next())
-o.bind("ALT + mouse_down", "Next window in group", hl.dsp.group.prev())
+o.bind("ALT + mouse_up", "Previous window in group", hl.dsp.group.prev())
+o.bind("ALT + mouse_down", "Next window in group", hl.dsp.group.next())
 
 -- Activate window in a group by more numbers
 for index = 1, 10 do
